@@ -1,0 +1,8 @@
+node_modules/
+chroma/
+dist/
+
+.DS_Store
+.git
+
+

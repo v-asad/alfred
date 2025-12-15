@@ -1,0 +1,35 @@
+{
+  "name": "alfred",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "chroma": "chroma run --host localhost --port 9876 --path ./chroma",
+    "ingest": "npx tsx rag/indexFiles.ts",
+    "query": "npx tsx rag/query.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/v-asad/alfred.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/v-asad/alfred/issues"
+  },
+  "homepage": "https://github.com/v-asad/alfred#readme",
+  "dependencies": {
+    "@chroma-core/default-embed": "^0.1.9",
+    "@llamaindex/huggingface": "^0.1.32",
+    "@llamaindex/ollama": "^0.1.23",
+    "chromadb": "^3.1.8",
+    "llamaindex": "^0.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.2",
+    "typescript": "^5.9.3"
+  }
+}
